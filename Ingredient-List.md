@@ -24,3 +24,37 @@
 
 ### Mixers
 * Apple Juice
+* Club Soda
+* Cola
+* Cranberry Juice
+* Cream
+* Crushed Ice
+* Ginger Ale
+* Ginger Beer
+* Grapefruit Juice
+* Lemon Juice
+* Lemon Soda
+* Lime Juice
+* Orange Juice
+* Pineapple Juice
+* Redbull
+* Sour Mix
+* Tomato Juice
+* Tonic Water
+* Worcestershire
+
+### Extras
+* Apple
+* Celery
+* Cranberry
+* Hot Sauce
+* Kool Aid
+* Lemon
+* Lime
+* Mint
+* Orange
+* Peach
+* Pineapple
+* Salt
+* Strawberry
+* Sugar Cubes
